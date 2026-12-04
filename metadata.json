@@ -1,0 +1,6 @@
+{
+  "name": "VocalKey · 입소리 타건 스튜디오",
+  "description": "숫자 키는 맑은 음계로, 한글 자판은 기계식 타건음과 입소리 퍼커션으로 울리는 자유 타이핑 연주 메모 에디터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
